@@ -27,8 +27,13 @@
             <groupId>org.slf4j</groupId>
             <artifactId>slf4j-simple</artifactId>
             <version>2.0.20</version>
-            <scope>test</scope>
         </dependency>
-
+        <!-- Source: https://mvnrepository.com/artifact/io.javalin/javalin -->
+        <dependency>
+            <groupId>io.javalin</groupId>
+            <artifactId>javalin</artifactId>
+            <version>7.2.4</version>
+            <scope>compile</scope>
+        </dependency>
     </dependencies>
 </project>
